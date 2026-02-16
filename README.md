@@ -45,8 +45,6 @@ Uma característica única de sua metodologia é a inclusão de soft skills e co
 
 ---
 
-Só me dizer o que você quer adicionar!
-::contentReference[oaicite:8]{index=8}
 # Gen-IA-Guitar_ensino-de-guitarra-JN
 
 Link do NotebookLM: https://notebooklm.google.com/notebook/661b8a43-bece-40b9-b6c1-249a15515acc?authuser=1
